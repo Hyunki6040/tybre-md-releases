@@ -28,10 +28,15 @@ server — open/create/search/print notes, read cross-project crosslinks, and
 
 ### Prerequisites
 
-- The `tybre` binary must be on `PATH`. It is registered automatically when
-  you install the Tybre.md desktop app (see
-  [`docs/prd/30-cli.md`](../../docs/prd/30-cli.md) §4.3) — no separate CLI
-  install step.
+- The `tybre` binary must be on `PATH`. The Tybre.md desktop app registers it
+  the first time it runs, and also installs or updates this plugin when Claude
+  Code is present, so the steps below are only needed if that didn't work.
+  Settings → Integrations → "tybre CLI · MCP" shows the result.
+- What the app changes: a link at `~/.local/bin/tybre` and, only if new
+  terminals don't look in that folder, one line marked `# Tybre.md CLI` in your
+  shell startup file. On Windows it adds the app folder to your user `PATH`.
+  If you delete the line, the app doesn't add it again. The link and the plugin
+  are put back the next time the app starts.
 - Verify it resolves before installing the plugin:
 
   ```
