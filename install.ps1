@@ -42,11 +42,24 @@ function Install-Tybre {
             return
         }
 
-        # Prefer the x64 NSIS installer (silent, per-user, no admin required)
+        # Update the copy that is already there: a PC set up with the .msi keeps
+        # the .msi, or the silent setup.exe would add a second Tybre next to it.
+        # New PCs get the setup.exe (silent, per-user, no admin required).
+        $uninstall = 'Software\Microsoft\Windows\CurrentVersion\Uninstall'
+        $hasMsi = [bool](Get-ChildItem "HKLM:\$uninstall" -ErrorAction SilentlyContinue |
+            Where-Object { $_.GetValue('DisplayName') -eq $appName -and $_.GetValue('UninstallString') -like '*msiexec*' })
+        $patterns = @()
+        if ($hasMsi) { $patterns += '*_x64_*.msi' }
+        if (-not $hasMsi -or (Test-Path "HKCU:\$uninstall\$appName")) { $patterns += '*x64-setup.exe' }
+
+        # Closing Tybre also ends the terminals inside it, this script included.
+        if ($hasMsi -and $env:TERM_PROGRAM -eq $appName) {
+            Write-Host '[X] Please run this in Windows PowerShell, outside Tybre: Tybre has to close to be updated.' -ForegroundColor Red
+            return
+        }
+
         function Find-WinAsset($rel) {
-            $a = $rel.assets | Where-Object { $_.name -like '*x64-setup.exe' } | Select-Object -First 1
-            if (-not $a) { $a = $rel.assets | Where-Object { $_.name -like '*-setup.exe' } | Select-Object -First 1 }
-            return $a
+            return $rel.assets | Where-Object { $_.name -like $patterns[0] } | Select-Object -First 1
         }
         $asset = Find-WinAsset $release
 
@@ -69,24 +82,71 @@ function Install-Tybre {
             return
         }
 
-        # ── Download ────────────────────────────────────────────────────────────
-        Write-Host "==> Downloading $appName $version..." -ForegroundColor Blue
-        $tmp = Join-Path $env:TEMP $asset.name
-        try {
-            Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $tmp -UseBasicParsing
-        } catch {
-            Write-Host '[X] Download failed.' -ForegroundColor Red
-            return
+        $openApp = Get-Process 'tybre-md' -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty Path
+        $wasRunning = [bool]$openApp
+        if ($wasRunning) {
+            Write-Host '[!] Tybre is open. It will close in 10 seconds and reopen after the update.' -ForegroundColor Yellow
+            Write-Host '    Save your work now, or press Ctrl+C to stop.' -ForegroundColor Yellow
+            Start-Sleep -Seconds 10
         }
+        foreach ($pattern in $patterns) {
+            $asset = $release.assets | Where-Object { $_.name -like $pattern } | Select-Object -First 1
+            if (-not $asset) { continue }
 
-        # ── Install (silent) ────────────────────────────────────────────────────
-        Write-Host '==> Installing...' -ForegroundColor Blue
-        # NSIS silent flag: /S  (Tauri installs to %LOCALAPPDATA%\Programs by default)
-        $proc = Start-Process -FilePath $tmp -ArgumentList '/S' -Wait -PassThru
-        Remove-Item $tmp -Force -ErrorAction SilentlyContinue
+            # ── Download ────────────────────────────────────────────────────────
+            Write-Host "==> Downloading $appName $version..." -ForegroundColor Blue
+            # Own random folder, then keep the file open: nothing can swap it between
+            # the check and the installer, which may run with administrator rights.
+            $dir = Join-Path $env:TEMP "tybre-$([guid]::NewGuid())"
+            New-Item -ItemType Directory -Path $dir | Out-Null
+            $tmp = Join-Path $dir $asset.name
+            try {
+                Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $tmp -UseBasicParsing
+            } catch {
+                Remove-Item $dir -Recurse -Force -ErrorAction SilentlyContinue
+                Write-Host '[X] Download failed.' -ForegroundColor Red
+                return
+            }
 
-        if ($proc.ExitCode -ne 0) {
-            Write-Host "[!] Installer exited with code $($proc.ExitCode)." -ForegroundColor Yellow
+            # ── Install ─────────────────────────────────────────────────────────
+            $lock = [IO.File]::Open($tmp, 'Open', 'Read', 'Read')
+            $hash = 'sha256:' + (Get-FileHash -InputStream $lock -Algorithm SHA256).Hash
+            if ($hash -ne $asset.digest) {
+                $lock.Dispose()
+                Remove-Item $dir -Recurse -Force -ErrorAction SilentlyContinue
+                Write-Host '[X] The downloaded file does not match the release. Nothing was installed.' -ForegroundColor Red
+                return
+            }
+            Write-Host '==> Installing...' -ForegroundColor Blue
+            $last = $pattern -eq $patterns[-1]
+            if ($tmp -like '*.msi') {
+                Write-Host '    Windows will ask for permission. Choose Yes.'
+                Get-Process 'tybre-md', 'tybre' -ErrorAction SilentlyContinue | Stop-Process -Force
+                $file = "$env:SystemRoot\System32\msiexec.exe"
+                $arguments = "/i `"$tmp`" /passive /norestart"
+                if ($wasRunning -and $last) { $arguments += ' AUTOLAUNCHAPP=True' }
+            } else {
+                # NSIS: /S = silent (closes a running Tybre itself), /R = reopen it
+                $file = $tmp
+                $arguments = '/S'
+                if ($wasRunning -and $last) { $arguments += ' /R' }
+            }
+            try {
+                # Not -Wait: that also waits for the Tybre the installer reopens
+                $proc = Start-Process -FilePath $file -ArgumentList $arguments -PassThru
+                $null = $proc.Handle # without this PowerShell 5.1 loses the exit code
+                $proc.WaitForExit()
+                $code = $proc.ExitCode
+            } catch { $code = $_.Exception.Message } finally { $lock.Dispose() }
+            Remove-Item $dir -Recurse -Force -ErrorAction SilentlyContinue
+
+            # 3010 = installed, Windows wants a restart to finish
+            if ($code -ne 0 -and $code -ne 3010) {
+                Write-Host "[X] Installation failed ($code). Close Tybre and try again." -ForegroundColor Red
+                if ($wasRunning -and -not (Get-Process 'tybre-md' -ErrorAction SilentlyContinue)) { Start-Process $openApp }
+                return
+            }
+            if ($code -eq 3010) { Write-Host '[!] Restart Windows to finish the update.' -ForegroundColor Yellow }
         }
 
         # ── Done ────────────────────────────────────────────────────────────────
