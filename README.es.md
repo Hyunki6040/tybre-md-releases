@@ -1,52 +1,79 @@
-<div align="center">
+<p align="right"><a href="./README.md">English</a> · <a href="./README.ko.md">한국어</a> · <b>Español</b> · <a href="./README.zh.md">中文</a></p>
 
-<a href="https://tybre.md/es"><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" /></a>
+<a href="https://tybre.md/es"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/hero-es-m.webp" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/hero-es.webp" alt="Tybre.md. Trabaja menos. Delega más. Proyectos, documentos, terminal y tus compañeros de IA, en una sola ventana." width="100%" /></picture></a>
 
-# Tybre.md
-
-### Proyectos, documentos, terminal y tus compañeros de IA, en una sola ventana.
+<a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/get-es-dark.png" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/get-es.png" alt="Descargar gratis" height="48" /></picture></a>
 
 macOS y Windows. Gratis para uso personal.
 
-[Sitio web](https://tybre.md/es) · [Descargar](#instalación) · [App móvil](https://tybre.md/es/mobile) · [Blog](https://tybre.md/es/blog) · [Para empresas](https://tybre.md/es/enterprise)
+En un Mac, abre Terminal y pega:
 
-[![descargar](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=descargar&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
-[![plataforma](https://img.shields.io/badge/plataforma-macOS%20%7C%20Windows-555)](#instalación)
-[![licencia](https://img.shields.io/badge/licencia-uso%20personal-555)](./LICENSE)
+```bash
+curl -fsSL https://tybre.md/install.sh | bash
+```
 
-[English](./README.md) · [한국어](./README.ko.md) · **Español** · [中文](./README.zh.md)
+Los comandos para Windows y los archivos de descarga están [más abajo](#install).
 
-<br />
+[Sitio web](https://tybre.md/es) · [App móvil](https://tybre.md/es/mobile) · [Blog](https://tybre.md/es/blog) · [Para empresas](https://tybre.md/es/enterprise)
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-es.png" alt="Un documento Markdown en el centro, los archivos del proyecto a la izquierda y una terminal con Claude Code a la derecha" width="880" />
+## Mil pestañas abiertas
+
+Copias una respuesta, la pegas en un documento y vuelves a explicarlo todo. Mientras tanto, una terminal lleva un buen rato esperándote.
+
+El trabajo disperso se ordena en la lista de proyectos, un proyecto por fila. Abre la carpeta que ya tienes.
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-es.webp" alt="Un documento Markdown en el centro, los archivos del proyecto a la izquierda y una terminal con Claude Code a la derecha" width="100%" />
 
 <sub>Son capturas de la beta 0.2.14 con proyectos de ejemplo.</sub>
 
-</div>
+**Escribir en Markdown**<br />Ves el formato mientras escribes, y las marcas de Markdown aparecen donde está el cursor. Los archivos siguen siendo `.md` normales, en la carpeta que ya tienes.
 
-## Qué puedes hacer
+**Terminal en la misma ventana**<br />Ejecuta Claude Code, Codex, git o lo que quieras junto al documento. Cada proyecto tiene sus propias terminales. Si una no está a la vista y pasa una hora en silencio, se detiene; con un clic vuelves a la misma carpeta y conversación.
 
-- **Escribir en Markdown**: Ves el formato mientras escribes, y las marcas de Markdown aparecen donde está el cursor. Los archivos siguen siendo `.md` normales, en la carpeta que ya tienes.
-- **Terminal en la misma ventana**: Ejecuta Claude Code, Codex, git o lo que quieras junto al documento. Cada proyecto tiene sus propias terminales. Si una no está a la vista y pasa una hora en silencio, se detiene; con un clic vuelves a la misma carpeta y conversación.
-- **Pasarle trabajo a la IA**: Selecciona un párrafo, añade una nota y envíalo. La IA pregunta antes de editar un archivo, salvo que elijas otra cosa.
-- **Ver quién te espera**: Las solicitudes de aprobación, los informes terminados y los chats sin leer de todos los proyectos se reúnen en una fila, arriba en Inicio.
-- **Enlaces y grafo**: Los `[[enlaces]]`, los enlaces entrantes y el grafo de notas vienen incluidos.
-- **Carpetas como tablas**: Añade fecha, estado o valoración a tus documentos y mira la carpeta como una tabla.
-- **Todo donde lo dejaste**: Al volver a abrir la app, regresan tus proyectos y pestañas. Con `Ctrl+1` a `Ctrl+9` cambias de proyecto.
+**Todo donde lo dejaste**<br />Al volver a abrir la app, regresan tus proyectos y pestañas. Con `Ctrl+1` a `Ctrl+9` cambias de proyecto.
 
-## La IA pregunta, tú decides
+## Selecciona, anota, envía
 
-La tarea que espera tu respuesta lleva la etiqueta "Te necesita". Puedes leer el documento al lado antes de permitir el cambio.
+Selecciona un párrafo de tu documento, añade una nota y envíalo a la IA. No hace falta saber comandos.
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/approval-es.png" alt="Una tarea de IA pide permiso para editar el plan de lanzamiento, con el documento abierto al lado" width="880" />
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/approval-es.webp" alt="Una tarea de IA pide permiso para editar el plan de lanzamiento, con el documento abierto al lado" width="100%" />
 
-## Mira cómo se conectan tus notas
+**La IA pregunta, tú decides**<br />La IA pregunta antes de editar un archivo, salvo que elijas otra cosa. La tarea que espera tu respuesta lleva la etiqueta "Te necesita". Puedes leer el documento al lado antes de permitir el cambio.
 
-Cada documento es un punto y cada enlace, una línea. Marca otros proyectos en la lista para verlos juntos.
+## Se ve quién te está esperando
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-es.png" alt="Grafo de notas enlazadas en un proyecto" width="880" />
+Las solicitudes de aprobación, los informes terminados y los chats sin leer de todos tus proyectos se reúnen en una fila, arriba en Inicio. ¿Lejos del escritorio? Conecta tu móvil y responde desde ahí.
 
-## Instalación
+### En tu móvil
+
+Responde a las solicitudes de aprobación y abre los archivos y terminales de tu ordenador desde el móvil. La app móvil funciona a través de Tybre en tu ordenador.
+
+- **Android**: [descarga el APK](https://github.com/Hyunki6040/tybre-md-releases/releases/download/mobile/Tybre.apk). No está en Google Play.
+- **iPhone**: lo instala por cable Tybre desde un Mac o un ordenador con Linux.
+
+[Guía paso a paso](https://tybre.md/es/mobile)
+
+## Lo que ya te resulta familiar
+
+El mismo archivo Markdown es tu documento, tus enlaces, tu grafo y tu tabla. Tus compañeros de IA también leen ese archivo.
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-es.webp" alt="Grafo de notas enlazadas en un proyecto" width="100%" />
+
+**Enlaces y grafo**<br />Los `[[enlaces]]`, los enlaces entrantes y el grafo de notas vienen incluidos. Cada documento es un punto y cada enlace, una línea. Marca otros proyectos en la lista para verlos juntos.
+
+**Carpetas como tablas**<br />Añade fecha, estado o valoración a tus documentos y mira la carpeta como una tabla.
+
+## Tus archivos, en tu ordenador
+
+Los documentos se guardan en tu ordenador. La sincronización, el uso compartido y la conexión con el móvil solo empiezan cuando tú los activas. Lo que le pasas a la IA se envía a la empresa de IA que elegiste. Las herramientas de IA como Claude y Codex son programas aparte, hechos por sus propias empresas.
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/ground.webp" alt="" width="100%" />
+
+<a id="install"></a>
+
+## Hora de aterrizar
+
+Gratis para uso personal. Empieza con una carpeta que ya tienes.
 
 ### macOS
 
@@ -84,22 +111,9 @@ Todas las versiones están en la página de [Releases](https://github.com/Hyunki
 | macOS, Intel | `Tybre.md_*_x64.dmg` |
 | Windows, 64 bits | `Tybre.md_*_x64-setup.exe` |
 
-## En tu móvil
-
-Responde a las solicitudes de aprobación y abre los archivos y terminales de tu ordenador desde el móvil. La app móvil funciona a través de Tybre en tu ordenador.
-
-- **Android**: [descarga el APK](https://github.com/Hyunki6040/tybre-md-releases/releases/download/mobile/Tybre.apk). No está en Google Play.
-- **iPhone**: lo instala por cable Tybre desde un Mac o un ordenador con Linux.
-
-[Guía paso a paso](https://tybre.md/es/mobile)
-
-## Actualizaciones
+### Actualizaciones
 
 Tybre busca una versión nueva al abrirse y la instala. Si sale una mientras trabajas, pulsa "Actualizar ahora" en el aviso. Para probar antes las novedades, cambia el canal de actualización a Beta en Ajustes.
-
-## Tus archivos y la IA
-
-Los documentos se guardan en tu ordenador. La sincronización, el uso compartido y la conexión con el móvil solo empiezan cuando tú los activas. Lo que le pasas a la IA se envía a la empresa de IA que elegiste. Las herramientas de IA como Claude y Codex son programas aparte, hechos por sus propias empresas.
 
 ## Licencia
 

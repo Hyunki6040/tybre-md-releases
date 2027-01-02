@@ -1,52 +1,79 @@
-<div align="center">
+<p align="right"><a href="./README.md">English</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <b>中文</b></p>
 
-<a href="https://tybre.md/zh"><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" /></a>
+<a href="https://tybre.md/zh"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/hero-zh-m.webp" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/hero-zh.webp" alt="Tybre.md。少做一点，多交给团队。项目、文档、终端和 AI 队友，都在同一个窗口里。" width="100%" /></picture></a>
 
-# Tybre.md
-
-### 项目、文档、终端和 AI 队友，都在同一个窗口里。
+<a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/get-zh-dark.png" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/get-zh.png" alt="免费下载" height="48" /></picture></a>
 
 支持 macOS 和 Windows。个人使用免费。
 
-[网站](https://tybre.md/zh) · [下载](#安装) · [手机应用](https://tybre.md/zh/mobile) · [博客](https://tybre.md/zh/blog) · [公司使用](https://tybre.md/zh/enterprise)
+在 Mac 上，打开“终端”并粘贴：
 
-[![下载](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=%E4%B8%8B%E8%BD%BD&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
-[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-macOS%20%7C%20Windows-555)](#安装)
-[![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-%E4%B8%AA%E4%BA%BA%E4%BD%BF%E7%94%A8-555)](./LICENSE)
+```bash
+curl -fsSL https://tybre.md/install.sh | bash
+```
 
-[English](./README.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · **中文**
+Windows 的命令和安装文件在[下面](#install)。
 
-<br />
+[网站](https://tybre.md/zh) · [手机应用](https://tybre.md/zh/mobile) · [博客](https://tybre.md/zh/blog) · [公司使用](https://tybre.md/zh/enterprise)
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-zh.png" alt="中间是 Markdown 文档，左边是项目文件，右边是运行 Claude Code 的终端" width="880" />
+## 窗口又多了一个
+
+把回答复制出来，粘贴到文档里，同样的话每次都得从头讲一遍。这期间，有个终端早就在等你回复了。
+
+散乱的工作排进项目列表，一行一个项目。直接打开现有的文件夹就行。
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-zh.webp" alt="中间是 Markdown 文档，左边是项目文件，右边是运行 Claude Code 的终端" width="100%" />
 
 <sub>图片是用示例项目拍下的 0.2.14 测试版画面。</sub>
 
-</div>
+**用 Markdown 写作**<br />写的时候就能看到格式，只有光标所在的地方才显示 Markdown 标记。文件仍是普通的 `.md`，留在你现有的文件夹里。
 
-## 能做什么
+**同一窗口里的终端**<br />在文档旁边运行 Claude Code、Codex、git 等。每个项目有自己的终端。不在屏幕上的终端安静一小时后会暂停，点一下就回到原来的文件夹和对话。
 
-- **用 Markdown 写作**：写的时候就能看到格式，只有光标所在的地方才显示 Markdown 标记。文件仍是普通的 `.md`，留在你现有的文件夹里。
-- **同一窗口里的终端**：在文档旁边运行 Claude Code、Codex、git 等。每个项目有自己的终端。不在屏幕上的终端安静一小时后会暂停，点一下就回到原来的文件夹和对话。
-- **把工作交给 AI**：选中一段，写上备注，发出去。除非你另行选择，AI 修改文件前会先问你。
-- **看到谁在等你**：所有项目的审批请求、送达的报告和未读对话，都汇集在主页最上面的一行。
-- **链接和图谱**：内置 `[[链接]]`、反向链接和笔记图谱。
-- **把文件夹当表格看**：给文档写上日期、状态或评分，再把文件夹当成表格来看。
-- **一切都在原来的位置**：重新打开应用，项目和标签页都会回来。用 `Ctrl+1` 到 `Ctrl+9` 切换项目。
+**一切都在原来的位置**<br />重新打开应用，项目和标签页都会回来。用 `Ctrl+1` 到 `Ctrl+9` 切换项目。
 
-## AI 来问，你来定
+## 选中，写上，发出
 
-需要你回答的任务会标上“等你确认”。可以先看旁边打开的文档，再允许修改。
+在文档里选中一段，写上备注，交给 AI 去做。不用懂命令。
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/approval-zh.png" alt="AI 任务请求修改发布计划，旁边打开着这份文档" width="880" />
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/approval-zh.webp" alt="AI 任务请求修改发布计划，旁边打开着这份文档" width="100%" />
 
-## 看看笔记怎么相连
+**AI 来问，你来定**<br />除非你另行选择，AI 修改文件前会先问你。需要你回答的任务会标上“等你确认”。可以先看旁边打开的文档，再允许修改。
 
-每份文档是一个点，每个链接是一条线。在列表里勾选其他项目，就能一起查看。
+## 谁在等你，一眼就能看到
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-zh.png" alt="一个项目里相互链接的笔记组成的图谱" width="880" />
+所有项目的审批请求、送达的报告和未读对话，都汇集在主页最上面的一行。不在电脑前？连接手机就能回复。
 
-## 安装
+### 在手机上使用
+
+用手机回复审批请求，打开电脑上的文件和终端。手机应用要连接电脑上的 Tybre 使用。
+
+- **Android**：[下载 APK](https://github.com/Hyunki6040/tybre-md-releases/releases/download/mobile/Tybre.apk)。没有上架 Google Play。
+- **iPhone**：由 Mac 或 Linux 电脑上的 Tybre 通过数据线安装。
+
+[安装和连接步骤](https://tybre.md/zh/mobile)
+
+## 这些你早就熟悉
+
+同一个 Markdown 文件，既是文档，也是链接、图谱和表格。AI 队友读的也是这个文件。
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-zh.webp" alt="一个项目里相互链接的笔记组成的图谱" width="100%" />
+
+**链接和图谱**<br />内置 `[[链接]]`、反向链接和笔记图谱。每份文档是一个点，每个链接是一条线。在列表里勾选其他项目，就能一起查看。
+
+**把文件夹当表格看**<br />给文档写上日期、状态或评分，再把文件夹当成表格来看。
+
+## 文件就在自己的电脑里
+
+文档保存在你自己的电脑里。同步、共享和手机连接，只有在你亲手开启后才会开始。交给 AI 的内容，会发送给你选择的 AI 公司。Claude、Codex 等 AI 工具是各家公司开发的独立程序。
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/ground.webp" alt="" width="100%" />
+
+<a id="install"></a>
+
+## 该降落了
+
+个人使用免费。从一个现有的文件夹开始吧。
 
 ### macOS
 
@@ -84,25 +111,12 @@ curl -fsSL https://tybre.md/install.cmd -o install.cmd && install.cmd && del ins
 | macOS，Intel | `Tybre.md_*_x64.dmg` |
 | Windows，64 位 | `Tybre.md_*_x64-setup.exe` |
 
-## 在手机上使用
-
-用手机回复审批请求，打开电脑上的文件和终端。手机应用要连接电脑上的 Tybre 使用。
-
-- **Android**：[下载 APK](https://github.com/Hyunki6040/tybre-md-releases/releases/download/mobile/Tybre.apk)。没有上架 Google Play。
-- **iPhone**：由 Mac 或 Linux 电脑上的 Tybre 通过数据线安装。
-
-[安装和连接步骤](https://tybre.md/zh/mobile)
-
-## 更新
+### 更新
 
 Tybre 会在打开时检查并安装新版本。使用过程中有新版本时，点通知里的“立即更新”。想先试新功能，可以在设置里把更新通道改成测试版。
-
-## 你的文件和 AI
-
-文档保存在你自己的电脑里。同步、共享和手机连接，只有在你亲手开启后才会开始。交给 AI 的内容，会发送给你选择的 AI 公司。Claude、Codex 等 AI 工具是各家公司开发的独立程序。
 
 ## 许可
 
 个人非商业使用免费。Tybre.md 不是开源软件，这个仓库存放发布文件和安装脚本。公司使用请看[公司版介绍](https://tybre.md/zh/enterprise)。完整条款见 [LICENSE](./LICENSE)。
 
-由韩国 Intense Lab 制作。 [tybre.md](https://tybre.md/zh)
+由韩国 Intense Lab 制作 [tybre.md](https://tybre.md/zh)
