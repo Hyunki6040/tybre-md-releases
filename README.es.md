@@ -22,9 +22,19 @@ Copias una respuesta, la pegas en un documento y vuelves a explicarlo todo. Mien
 
 El trabajo disperso se ordena en la lista de proyectos, un proyecto por fila. Abre la carpeta que ya tienes.
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-es.webp" alt="Un documento Markdown en el centro, los archivos del proyecto a la izquierda y una terminal con Claude Code a la derecha" width="100%" />
+<picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-es-m.webp" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-es.webp" alt="La lista de proyectos abierta sobre la app: cinco proyectos, cada uno con sus terminales y un punto que indica si está trabajando, en calma o apagada" width="100%" /></picture>
 
 <sub>Son capturas de la beta 0.2.14 con proyectos de ejemplo.</sub>
+
+**Todos tus proyectos y terminales en una lista**<br />Pasa el ratón por la lista de proyectos de la izquierda y se abre: cada proyecto con sus terminales debajo. Haz clic en un nombre y vas directo a ese proyecto y a esa terminal.
+
+- **Punto verde que late**: algo está trabajando en esa terminal.
+- **Punto gris**: la terminal está encendida y en calma.
+- **Aro vacío y nombre en gris**: no hay ninguna terminal en marcha. Aún no se ha abierto, o se detuvo para ahorrar memoria. Haz clic y arranca.
+- **Número rojo**: mensajes sin leer en ese proyecto.
+- **Nueva sesión** añade otra terminal.
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-es.webp" alt="Un documento Markdown en el centro, los archivos del proyecto a la izquierda y una terminal con Claude Code a la derecha" width="100%" />
 
 **Escribir en Markdown**<br />Ves el formato mientras escribes, y las marcas de Markdown aparecen donde está el cursor. Los archivos siguen siendo `.md` normales, en la carpeta que ya tienes.
 

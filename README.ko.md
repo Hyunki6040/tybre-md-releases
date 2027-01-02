@@ -22,9 +22,19 @@ Windows 명령과 설치 파일은 [아래](#install)에 있습니다.
 
 흩어진 일이 프로젝트 목록에 한 줄씩 자리를 잡습니다. 쓰던 폴더를 그대로 열면 됩니다.
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-ko.webp" alt="가운데에 마크다운 문서, 왼쪽에 프로젝트 파일, 오른쪽에 Claude Code가 도는 터미널이 있는 화면" width="100%" />
+<picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-ko-m.webp" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-ko.webp" alt="앱 위에 펼쳐진 프로젝트 목록. 프로젝트 다섯 개 아래에 터미널 이름이 있고, 점이 작업 중인지 조용한지 꺼져 있는지 알려 줍니다" width="100%" /></picture>
 
 <sub>0.2.14 베타를 예시 프로젝트로 찍은 화면입니다.</sub>
+
+**프로젝트와 터미널이 한 목록에**<br />왼쪽 프로젝트 목록에 마우스를 올리면 목록이 펼쳐지고, 프로젝트마다 그 아래에 터미널이 보입니다. 이름을 누르면 그 프로젝트의 그 터미널로 바로 갑니다.
+
+- **숨 쉬듯 밝아지는 초록 점**: 그 터미널에서 작업이 돌아가고 있습니다.
+- **회색 점**: 터미널이 켜져 있고 조용합니다.
+- **빈 고리와 흐린 이름**: 실행 중인 터미널이 없습니다. 아직 열지 않았거나 메모리를 아끼려고 멈춘 것이고, 누르면 시작합니다.
+- **빨간 숫자**: 그 프로젝트에서 아직 읽지 않은 메시지 수입니다.
+- **새 세션**을 누르면 터미널이 하나 더 생깁니다.
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-ko.webp" alt="가운데에 마크다운 문서, 왼쪽에 프로젝트 파일, 오른쪽에 Claude Code가 도는 터미널이 있는 화면" width="100%" />
 
 **마크다운으로 쓰기**<br />서식이 보이는 상태로 쓰고, 커서를 둔 곳에서만 마크다운 기호가 나타납니다. 파일은 쓰던 폴더에 일반 `.md`로 남습니다.
 

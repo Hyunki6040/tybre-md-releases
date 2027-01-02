@@ -22,9 +22,19 @@ Windows 的命令和安装文件在[下面](#install)。
 
 散乱的工作排进项目列表，一行一个项目。直接打开现有的文件夹就行。
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-zh.webp" alt="中间是 Markdown 文档，左边是项目文件，右边是运行 Claude Code 的终端" width="100%" />
+<picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-zh-m.webp" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-zh.webp" alt="项目列表在应用上展开：五个项目，各自下面是终端名称，圆点表示终端正在工作、空闲还是没有运行" width="100%" /></picture>
 
 <sub>图片是用示例项目拍下的 0.2.14 测试版画面。</sub>
+
+**所有项目和终端，都在一张列表里**<br />把鼠标移到左侧的项目列表上，列表就会展开：每个项目下面是它的终端。点一下名字，就直接进入那个项目的那个终端。
+
+- **一明一暗的绿点**：这个终端里有任务正在运行。
+- **灰点**：终端开着，暂时没有动静。
+- **空心圆环、灰色名字**：没有终端在运行。可能还没打开过，也可能为了节省内存被停掉了，点一下就会启动。
+- **红色数字**：这个项目里未读的消息数。
+- **新建会话**：再开一个终端。
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-zh.webp" alt="中间是 Markdown 文档，左边是项目文件，右边是运行 Claude Code 的终端" width="100%" />
 
 **用 Markdown 写作**<br />写的时候就能看到格式，只有光标所在的地方才显示 Markdown 标记。文件仍是普通的 `.md`，留在你现有的文件夹里。
 

@@ -22,9 +22,19 @@ You copy an answer, paste it into a doc, and explain the same thing all over aga
 
 Scattered work settles into the project list, one project per row. Just open the folder you already have.
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-en.webp" alt="A Markdown document in the middle, the project's files on the left, and a terminal running Claude Code on the right" width="100%" />
+<picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-en-m.webp" /><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/rail-en.webp" alt="The project list open over the app: five projects, each with its terminals and a dot that shows whether one is working, quiet or off" width="100%" /></picture>
 
 <sub>The pictures show the 0.2.14 beta with sample projects.</sub>
+
+**Every project, every terminal, one list**<br />Move the pointer over the project list on the left and it opens: each project with its terminals underneath. Click a name and you are in that project, in that terminal.
+
+- **Green dot that breathes**: something is working in that terminal.
+- **Grey dot**: the terminal is on and quiet.
+- **Hollow ring, grey name**: no terminal is running. It has not been opened yet, or it was stopped to save memory. Click it and it starts.
+- **Red number**: unread messages in that project.
+- **New session** adds another terminal.
+
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-en.webp" alt="A Markdown document in the middle, the project's files on the left, and a terminal running Claude Code on the right" width="100%" />
 
 **Write in Markdown**<br />You see the formatting while you write, and the Markdown marks show up where your cursor is. Files stay plain `.md` on your computer, in the folder you already have.
 
