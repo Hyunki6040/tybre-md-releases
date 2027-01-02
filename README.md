@@ -1,142 +1,108 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" />
+<a href="https://tybre.md/en"><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" /></a>
 
 # Tybre.md
 
-### Write. Run. See. — one window. Zero context-switching.
+### Projects, documents, a terminal and your AI teammates, in one window.
 
-A markdown editor, a **real terminal**, and a **browser** — fused into one native window.
-Stop Alt-Tabbing your flow away. All in **5MB**.
+macOS and Windows. Free for personal use.
 
-[![Latest release](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=download&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
-[![Platforms](https://img.shields.io/badge/macOS%20·%20Windows-supported-111?logo=apple&logoColor=white)](#install)
-![Size](https://img.shields.io/badge/app%20size-~5MB-22c55e)
-![License](https://img.shields.io/badge/license-proprietary%20·%20non--commercial-555)
+[Website](https://tybre.md/en) · [Download](#install) · [Phone app](https://tybre.md/en/mobile) · [Blog](https://tybre.md/en/blog) · [For companies](https://tybre.md/en/enterprise)
+
+[![download](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=download&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
+[![platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-555)](#install)
+[![license](https://img.shields.io/badge/license-personal%20use-555)](./LICENSE)
 
 **English** · [한국어](./README.ko.md) · [Español](./README.es.md) · [中文](./README.zh.md)
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/hero-en.jpeg" alt="Tybre.md — Write. Run. See. One window." width="820" />
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-en.png" alt="A Markdown document in the middle, the project's files on the left, and a terminal running Claude Code on the right" width="880" />
 
-<br />
-
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/editor-demo.gif" alt="WYSIWYG syntax-reveal editing" width="410" /> <img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-demo.gif" alt="Knowledge graph with momentum" width="410" />
+<sub>The pictures show the 0.2.14 beta with sample projects.</sub>
 
 </div>
 
----
+## What it does
 
-## 🤔 The problem
+- **Write in Markdown**: You see the formatting while you write, and the Markdown marks show up where your cursor is. Files stay plain `.md` on your computer, in the folder you already have.
+- **Terminal in the same window**: Run Claude Code, Codex, git or anything else beside your document. Each project keeps its own terminals. One that is off screen and quiet for an hour pauses, and a click brings back the same folder and conversation.
+- **Hand work to AI**: Select a paragraph, add a note and send it. AI asks before it edits a file, unless you choose otherwise.
+- **See who is waiting on you**: Approval requests, finished reports and unread chats from every project gather in one row at the top of Home.
+- **Links and graph**: `[[links]]`, backlinks and a graph of your notes are built in.
+- **Folders as tables**: Give documents a date, a status or a rating, then view the folder as a table.
+- **Everything where you left it**: Reopen the app and your projects and tabs come back. `Ctrl+1` to `Ctrl+9` switches projects.
 
-You're vibe-coding with Claude Code. Your workflow is scattered across windows:
+## AI asks, you decide
 
-- A markdown editor in one window, a terminal in another, a browser in a third.
-- **Alt-Tab, Alt-Tab, Alt-Tab** — your focus leaks away on every switch.
-- A new window (or app) per project, and `cd`-ing around to find the right directory.
+A task that needs your answer is marked "Needs you". You can read the document beside it before you allow the edit.
 
-Tybre.md collapses all of that into **a single window** that remembers everything.
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/approval-en.png" alt="An AI task asking for permission to edit launch-plan.md, with the document open beside it" width="880" />
 
-| 😖 Before | 🎯 With Tybre |
-|-----------|---------------|
-| Spawn a new window/app per project and alt-tab to find it | Switch projects instantly with `Ctrl+1–9` — in one window |
-| Juggle a separate terminal window for each project | The built-in terminal keeps a session **per project** — one window |
-| `cd` to hunt down the project directory every time | Switch and its location, tabs, and terminal are **restored** as you left them |
+## See how your notes connect
 
----
+Every document is a point and every link is a line. Tick other projects in the list to see them together.
 
-## ✨ Features
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-en.png" alt="A graph of linked notes in one project" width="880" />
 
-| | |
-|---|---|
-| 📝 **WYSIWYG Markdown** | Syntax-reveal editor powered by Milkdown. Read clean prose, hover to reveal the markup. Code blocks with Shiki highlighting built in. |
-| 🖥️ **Built-in Terminal** | Full PTY terminal via xterm.js. Run Claude Code, git, npm — without leaving the window. Multiple sessions per project. |
-| 🌐 **Inline Browser** | Preview instantly with a built-in browser pane and URL bar. No more Alt-Tab to Chrome to check your work. |
-| ⚡ **Instant Project Switch** | `Ctrl+1–9` to jump between projects. Each one keeps its own tabs, terminal sessions, and workspace state. |
-| 💾 **Session Restore** | Close the app, reopen it — every project, tab, and terminal is exactly where you left it. |
-| 🪶 **Native · 5MB** | Tauri-native build. Instant response without the Electron bloat. macOS (Apple Silicon & Intel) and Windows. |
-
----
-
-## 📸 Screenshot
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/screenshot.png" alt="Tybre.md editor — syntax-reveal WYSIWYG" width="760" />
-<br />
-<sub>Syntax-reveal WYSIWYG — hover a line to expose the <code>##</code> markup, with a live word & character count.</sub>
-</div>
-
----
-
-## ⚖️ Tybre vs. the others
-
-|  | **Tybre.md** | Typora | Obsidian | VS Code | Notion |
-|--|:--:|:--:|:--:|:--:|:--:|
-| WYSIWYG Markdown | ✅ | ✅ | 🟡 | ❌ | ✅ |
-| Built-in terminal | ✅ | ❌ | 🟡 | ✅ | ❌ |
-| Built-in browser preview | ✅ | ❌ | 🟡 | 🟡 | ❌ |
-| Claude Code native | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Instant project switch | ✅ | ❌ | 🟡 | 🟡 | ❌ |
-| Native app (< 10MB) | ✅ | ✅ | ❌ | ❌ | ❌ |
-| One-time price | ✅ | ✅ | 🟡 | ✅ | ❌ |
-
-<sub>✅ yes · 🟡 partial · ❌ no</sub>
-
----
-
-## 📦 Install
+## Install
 
 ### macOS
 
-Open **Terminal** and paste:
+Open Terminal and paste:
 
 ```bash
 curl -fsSL https://tybre.md/install.sh | bash
 ```
 
-Supports **Apple Silicon (M1/M2/M3)** and **Intel**. After installing, search for "Tybre" in Spotlight (⌘ Space).
+Works on Apple Silicon and Intel.
 
 ### Windows
 
-**PowerShell:**
+In PowerShell:
 
 ```powershell
 irm https://tybre.md/install.ps1 | iex
 ```
 
-**Command Prompt (CMD):**
+In Command Prompt:
 
 ```batch
 curl -fsSL https://tybre.md/install.cmd -o install.cmd && install.cmd && del install.cmd
 ```
 
-Installs the x64 build to `%LOCALAPPDATA%\Programs` (no admin required). After installing, search for "Tybre" in the Start Menu.
+Installs the 64-bit version for your account. No administrator rights needed.
 
-> Prefer a file? Grab the installer from the [**latest release**](https://github.com/Hyunki6040/tybre-md-releases/releases/latest).
+### Or download a file
 
----
+Every version is on the [Releases](https://github.com/Hyunki6040/tybre-md-releases/releases) page.
 
-## 🔄 Auto-update
+| Computer | File |
+| --- | --- |
+| macOS, Apple Silicon | `Tybre.md_*_aarch64.dmg` |
+| macOS, Intel | `Tybre.md_*_x64.dmg` |
+| Windows, 64-bit | `Tybre.md_*_x64-setup.exe` |
 
-Updates are delivered **automatically inside the app**. When a new version is available, a banner appears — click **"Update now"** and Tybre updates and restarts itself. No re-download, no reinstall.
+## On your phone
 
----
+Answer approval requests and open your computer's files and terminals from your phone. The phone app works through Tybre on your computer.
 
-## ⬇️ Downloads
+- **Android**: [download the APK](https://github.com/Hyunki6040/tybre-md-releases/releases/download/mobile/Tybre.apk). It is not on Google Play.
+- **iPhone**: Tybre on a Mac or Linux computer installs it over a cable.
 
-See the [**Releases**](https://github.com/Hyunki6040/tybre-md-releases/releases) page for all versions and changelogs.
+[Step-by-step guide](https://tybre.md/en/mobile)
 
-| Platform | File |
-|----------|------|
-| macOS (Apple Silicon) | `Tybre.md_*_aarch64.dmg` |
-| macOS (Intel) | `Tybre.md_*_x64.dmg` |
-| Windows (x64) | `Tybre.md_*_x64-setup.exe` |
+## Updates
 
----
+Tybre checks for a new version when it opens and installs it. If one comes out while you are working, press "Update now" in the notice. To try new features early, set the update channel to Beta in Settings.
 
-## ℹ️ About
+## Your files and AI
 
-Tybre.md is built with **Tauri v2 + React 19**. The source code is maintained in a private repository; this repo exists to distribute public release binaries and the auto-update endpoint.
+Documents are saved on your computer. Sync, sharing and the phone connection start only when you turn them on. What you hand to AI is sent to the AI company you chose. AI tools such as Claude and Codex are separate programs made by their own companies.
 
-🇰🇷 Made in Korea by **Intense Lab**. Tybre.md is **proprietary software — personal, non-commercial use only** (not open source). Commercial use is prohibited without prior written permission. See [LICENSE](./LICENSE).
+## License
+
+Free for personal, non-commercial use. Tybre.md is not open source: this repository holds the release files and the installers. To use it at work, see [Tybre for companies](https://tybre.md/en/enterprise). Full terms are in [LICENSE](./LICENSE).
+
+Made in Korea by Intense Lab. [tybre.md](https://tybre.md/en)

@@ -1,142 +1,108 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" />
+<a href="https://tybre.md/ko"><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" /></a>
 
 # Tybre.md
 
-### 쓰고, 실행하고, 확인하고 — 창 하나로 끝.
+### 프로젝트와 문서, 터미널, AI 팀원이 한 창에 모입니다.
 
-마크다운 에디터 · **진짜 터미널** · **브라우저** 를 하나의 네이티브 창에.
-더 이상 Alt-Tab으로 흐름 끊기지 마세요. 딱 **5MB**.
+macOS와 Windows. 개인은 무료입니다.
 
-[![최신 릴리즈](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=download&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
-[![지원 플랫폼](https://img.shields.io/badge/macOS%20·%20Windows-지원-111?logo=apple&logoColor=white)](#설치)
-![용량](https://img.shields.io/badge/앱%20용량-~5MB-22c55e)
-![License](https://img.shields.io/badge/license-proprietary%20·%20non--commercial-555)
+[웹사이트](https://tybre.md/ko) · [내려받기](#설치) · [휴대폰 앱](https://tybre.md/ko/mobile) · [블로그](https://tybre.md/ko/blog) · [회사에서 쓰기](https://tybre.md/ko/enterprise)
+
+[![내려받기](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
+[![지원](https://img.shields.io/badge/%EC%A7%80%EC%9B%90-macOS%20%7C%20Windows-555)](#설치)
+[![라이선스](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-%EA%B0%9C%EC%9D%B8%EC%9A%A9-555)](./LICENSE)
 
 [English](./README.md) · **한국어** · [Español](./README.es.md) · [中文](./README.zh.md)
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/hero-ko.jpeg" alt="Tybre.md — 쓰고, 실행하고, 확인하는 단 하나의 창" width="820" />
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-ko.png" alt="가운데에 마크다운 문서, 왼쪽에 프로젝트 파일, 오른쪽에 Claude Code가 도는 터미널이 있는 화면" width="880" />
 
-<br />
-
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/editor-demo.gif" alt="위지윅 문법 표시 편집" width="410" /> <img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-demo.gif" alt="관성 스크롤 지식 그래프" width="410" />
+<sub>0.2.14 베타를 예시 프로젝트로 찍은 화면입니다.</sub>
 
 </div>
 
----
+## 할 수 있는 일
 
-## 🤔 문제
+- **마크다운으로 쓰기**: 서식이 보이는 상태로 쓰고, 커서를 둔 곳에서만 마크다운 기호가 나타납니다. 파일은 쓰던 폴더에 일반 `.md`로 남습니다.
+- **같은 창의 터미널**: 문서 옆에서 Claude Code, Codex, git을 실행합니다. 터미널은 프로젝트마다 따로 있습니다. 화면에 없는 터미널이 한 시간 동안 조용하면 쉬고, 누르면 같은 폴더와 대화로 돌아옵니다.
+- **AI에게 일 맡기기**: 문단을 고르고 메모를 달아 보냅니다. 따로 바꾸지 않으면 AI는 파일을 고치기 전에 먼저 묻습니다.
+- **누가 기다리는지 보기**: 모든 프로젝트의 승인 요청과 도착한 보고, 안 읽은 대화가 홈 맨 위 한 줄에 모입니다.
+- **링크와 그래프**: `[[링크]]`와 백링크, 노트 그래프가 기본으로 들어 있습니다.
+- **폴더를 표로 보기**: 문서에 날짜, 상태, 별점을 적고 폴더를 표로 봅니다.
+- **하던 자리 그대로**: 앱을 다시 열면 프로젝트와 탭이 돌아옵니다. `Ctrl+1`부터 `Ctrl+9`로 프로젝트를 바꿉니다.
 
-Claude Code로 바이브 코딩을 하면, 작업이 여러 창에 흩어집니다:
+## AI가 묻고, 내가 정합니다
 
-- 마크다운 에디터는 이 창, 터미널은 저 창, 브라우저는 또 다른 창.
-- **Alt-Tab, Alt-Tab, Alt-Tab** — 전환할 때마다 집중력이 새어 나갑니다.
-- 프로젝트마다 새 창(또는 앱)을 띄우고, `cd`로 디렉터리를 찾아 헤맵니다.
+답이 필요한 작업에는 "확인 필요"가 붙습니다. 옆에 열린 문서를 읽어 보고 수정을 허용하면 됩니다.
 
-Tybre.md는 이 모든 걸 **자리와 상태를 전부 기억하는 단 하나의 창**으로 합칩니다.
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/approval-ko.png" alt="AI 작업이 출시 계획.md를 고쳐도 되는지 묻고, 옆에 그 문서가 열려 있는 화면" width="880" />
 
-| 😖 이전 | 🎯 Tybre 사용 시 |
-|---------|------------------|
-| 프로젝트마다 새 창·앱을 띄우고 alt-tab으로 헤매기 | 한 창에서 `Ctrl+1~9`로 프로젝트 즉시 전환 |
-| 프로젝트별로 터미널 창을 따로 열어 관리하기 | 내장 터미널이 **프로젝트마다** 세션을 기억 — 창은 하나 |
-| 매번 `cd`로 프로젝트 디렉터리를 찾아 들어가기 | 전환하면 그 프로젝트의 위치·탭·터미널이 **그대로 복원** |
+## 노트가 이어진 모양
 
----
+문서는 점, 링크는 선입니다. 목록에서 다른 프로젝트를 켜면 함께 보입니다.
 
-## ✨ 기능
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-ko.png" alt="한 프로젝트에서 서로 연결된 노트들의 그래프" width="880" />
 
-| | |
-|---|---|
-| 📝 **위지윅 마크다운** | Milkdown 기반 문법 표시 에디터. 깔끔한 글을 보다가 커서를 올리면 마크업이 나타납니다. Shiki 코드 하이라이팅 내장. |
-| 🖥️ **내장 터미널** | xterm.js 풀 PTY 터미널. Claude Code, git, npm을 창을 벗어나지 않고 실행. 프로젝트당 다중 세션. |
-| 🌐 **인라인 브라우저** | URL 바가 있는 내장 브라우저로 결과를 즉시 미리보기. 더 이상 크롬으로 Alt-Tab 하지 않아도 됩니다. |
-| ⚡ **즉시 프로젝트 전환** | `Ctrl+1~9`로 프로젝트 사이를 점프. 각 프로젝트가 자기 탭·터미널·워크스페이스 상태를 기억합니다. |
-| 💾 **세션 복원** | 앱을 닫았다 열어도 모든 프로젝트·탭·터미널 상태가 그대로. 떠난 자리에서 그대로 시작. |
-| 🪶 **네이티브 · 5MB** | Tauri 네이티브 빌드. Electron 덩치 없이 즉각 반응. macOS(Apple Silicon·Intel)·Windows 지원. |
-
----
-
-## 📸 스크린샷
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/screenshot.png" alt="Tybre.md 에디터 — 문법 표시 위지윅" width="760" />
-<br />
-<sub>커서를 올리면 <code>##</code> 문법이 드러나는 위지윅, 그리고 실시간 단어·글자 수.</sub>
-</div>
-
----
-
-## ⚖️ Tybre vs. 다른 도구
-
-|  | **Tybre.md** | Typora | Obsidian | VS Code | Notion |
-|--|:--:|:--:|:--:|:--:|:--:|
-| 위지윅 마크다운 | ✅ | ✅ | 🟡 | ❌ | ✅ |
-| 내장 터미널 | ✅ | ❌ | 🟡 | ✅ | ❌ |
-| 내장 브라우저 미리보기 | ✅ | ❌ | 🟡 | 🟡 | ❌ |
-| Claude Code 네이티브 | ✅ | ❌ | ❌ | ❌ | ❌ |
-| 즉시 프로젝트 전환 | ✅ | ❌ | 🟡 | 🟡 | ❌ |
-| 네이티브 앱 (10MB 미만) | ✅ | ✅ | ❌ | ❌ | ❌ |
-| 1회 결제 | ✅ | ✅ | 🟡 | ✅ | ❌ |
-
-<sub>✅ 지원 · 🟡 부분 지원 · ❌ 미지원</sub>
-
----
-
-## 📦 설치
+## 설치
 
 ### macOS
 
-**터미널**을 열고 아래 한 줄을 붙여넣으세요:
+터미널을 열고 붙여 넣습니다.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/install.sh | bash
+curl -fsSL https://tybre.md/install.sh | bash
 ```
 
-**Apple Silicon(M1/M2/M3)**·**Intel** 지원. 설치 후 Spotlight(⌘ Space)에서 "Tybre"로 검색하면 실행됩니다.
+Apple Silicon과 Intel을 모두 지원합니다.
 
 ### Windows
 
-**PowerShell:**
+PowerShell에서:
 
 ```powershell
-irm https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/install.ps1 | iex
+irm https://tybre.md/install.ps1 | iex
 ```
 
-**명령 프롬프트(CMD):**
+명령 프롬프트에서:
 
 ```batch
-curl -fsSL https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/install.cmd -o install.cmd && install.cmd && del install.cmd
+curl -fsSL https://tybre.md/install.cmd -o install.cmd && install.cmd && del install.cmd
 ```
 
-x64 빌드를 `%LOCALAPPDATA%\Programs`에 설치합니다(관리자 권한 불필요). 설치 후 시작 메뉴에서 "Tybre"로 검색하세요.
+내 계정에 64비트 버전을 설치합니다. 관리자 권한이 필요 없습니다.
 
-> 파일로 받고 싶다면 [**최신 릴리즈**](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)에서 설치 파일을 내려받으세요.
+### 파일로 받기
 
----
+모든 버전은 [릴리즈](https://github.com/Hyunki6040/tybre-md-releases/releases) 페이지에 있습니다.
 
-## 🔄 자동 업데이트
+| 컴퓨터 | 파일 |
+| --- | --- |
+| macOS, Apple Silicon | `Tybre.md_*_aarch64.dmg` |
+| macOS, Intel | `Tybre.md_*_x64.dmg` |
+| Windows, 64비트 | `Tybre.md_*_x64-setup.exe` |
 
-업데이트는 **앱 안에서 자동으로** 제공됩니다. 새 버전이 나오면 배너가 뜨고, **"Update now"**를 누르면 Tybre가 스스로 업데이트 후 재시작합니다. 다시 다운로드·재설치할 필요가 없습니다.
+## 휴대폰에서 쓰기
 
----
+휴대폰에서 승인 요청에 답하고, 내 컴퓨터의 파일과 터미널을 엽니다. 휴대폰 앱은 컴퓨터의 Tybre에 연결해서 씁니다.
 
-## ⬇️ 다운로드
+- **Android**: [APK 내려받기](https://github.com/Hyunki6040/tybre-md-releases/releases/download/mobile/Tybre.apk). Google Play에는 없습니다.
+- **iPhone**: Mac이나 Linux 컴퓨터의 Tybre가 케이블로 설치합니다.
 
-모든 버전과 변경 내역은 [**Releases**](https://github.com/Hyunki6040/tybre-md-releases/releases) 페이지를 참고하세요.
+[설치와 연결 방법](https://tybre.md/ko/mobile)
 
-| 플랫폼 | 파일 |
-|--------|------|
-| macOS (Apple Silicon) | `Tybre.md_*_aarch64.dmg` |
-| macOS (Intel) | `Tybre.md_*_x64.dmg` |
-| Windows (x64) | `Tybre.md_*_x64-setup.exe` |
+## 업데이트
 
----
+Tybre는 켤 때 새 버전을 확인해 설치합니다. 쓰는 중에 새 버전이 나오면 알림에서 "지금 업데이트"를 누르세요. 새 기능을 먼저 써 보려면 설정에서 업데이트 채널을 베타로 바꿉니다.
 
-## ℹ️ 소개
+## 내 파일과 AI
 
-Tybre.md는 **Tauri v2 + React 19**로 만들었습니다. 소스 코드는 비공개 저장소에서 관리하며, 이 저장소는 공개 릴리즈 바이너리 배포와 자동 업데이트 엔드포인트 역할을 합니다.
+문서는 내 컴퓨터에 저장됩니다. 동기화와 공유, 휴대폰 연결은 직접 켤 때만 시작됩니다. AI에게 맡긴 내용은 고르신 AI 회사로 전송됩니다. Claude, Codex 같은 AI 도구는 각 회사가 만든 별도 프로그램입니다.
 
-🇰🇷 대한민국에서 **Intense Lab**이 만들었습니다. Tybre.md는 **독점 소프트웨어로 개인·비상업적 사용에 한합니다**(오픈소스 아님). 사전 서면 허가 없이 상업적 사용은 금지됩니다. [LICENSE](./LICENSE) 참고.
+## 라이선스
+
+개인이 비상업 목적으로 쓰면 무료입니다. Tybre.md는 오픈소스가 아니며, 이 저장소에는 배포 파일과 설치 스크립트가 있습니다. 회사에서 쓰려면 [회사용 안내](https://tybre.md/ko/enterprise)를 봐 주세요. 전체 조건은 [LICENSE](./LICENSE)에 있습니다.
+
+한국의 Intense Lab이 만듭니다. [tybre.md](https://tybre.md/ko)

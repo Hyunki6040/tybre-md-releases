@@ -1,142 +1,108 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" />
+<a href="https://tybre.md/zh"><img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/icon.png" width="96" height="96" alt="Tybre.md" /></a>
 
 # Tybre.md
 
-### 写作、运行、预览 — 一个窗口搞定，告别窗口切换。
+### 项目、文档、终端和 AI 队友，都在同一个窗口里。
 
-Markdown 编辑器、**真实终端**、**浏览器** — 融合进一个原生窗口。
-不再用 Alt-Tab 打断心流。整个应用仅 **5MB**。
+支持 macOS 和 Windows。个人使用免费。
 
-[![最新版本](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=下载&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
-[![支持平台](https://img.shields.io/badge/macOS%20·%20Windows-支持-111?logo=apple&logoColor=white)](#安装)
-![体积](https://img.shields.io/badge/应用体积-~5MB-22c55e)
-![许可](https://img.shields.io/badge/许可-专有%20·%20非商业-555)
+[网站](https://tybre.md/zh) · [下载](#安装) · [手机应用](https://tybre.md/zh/mobile) · [博客](https://tybre.md/zh/blog) · [公司使用](https://tybre.md/zh/enterprise)
+
+[![下载](https://img.shields.io/github/v/release/Hyunki6040/tybre-md-releases?label=%E4%B8%8B%E8%BD%BD&color=4A7FBF)](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)
+[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-macOS%20%7C%20Windows-555)](#安装)
+[![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-%E4%B8%AA%E4%BA%BA%E4%BD%BF%E7%94%A8-555)](./LICENSE)
 
 [English](./README.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · **中文**
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/hero-zh.jpeg" alt="Tybre.md — 写作、运行、预览，一个窗口搞定" width="820" />
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/document-zh.png" alt="中间是 Markdown 文档，左边是项目文件，右边是运行 Claude Code 的终端" width="880" />
 
-<br />
-
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/editor-demo.gif" alt="所见即所得语法显现编辑" width="410" /> <img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-demo.gif" alt="带惯性的知识图谱" width="410" />
+<sub>图片是用示例项目拍下的 0.2.14 测试版画面。</sub>
 
 </div>
 
----
+## 能做什么
 
-## 🤔 痛点
+- **用 Markdown 写作**：写的时候就能看到格式，只有光标所在的地方才显示 Markdown 标记。文件仍是普通的 `.md`，留在你现有的文件夹里。
+- **同一窗口里的终端**：在文档旁边运行 Claude Code、Codex、git 等。每个项目有自己的终端。不在屏幕上的终端安静一小时后会暂停，点一下就回到原来的文件夹和对话。
+- **把工作交给 AI**：选中一段，写上备注，发出去。除非你另行选择，AI 修改文件前会先问你。
+- **看到谁在等你**：所有项目的审批请求、送达的报告和未读对话，都汇集在主页最上面的一行。
+- **链接和图谱**：内置 `[[链接]]`、反向链接和笔记图谱。
+- **把文件夹当表格看**：给文档写上日期、状态或评分，再把文件夹当成表格来看。
+- **一切都在原来的位置**：重新打开应用，项目和标签页都会回来。用 `Ctrl+1` 到 `Ctrl+9` 切换项目。
 
-用 Claude Code 开发时，你的工作散落在多个窗口里：
+## AI 来问，你来定
 
-- Markdown 编辑器在一个窗口，终端在另一个，浏览器在第三个。
-- **Alt-Tab、Alt-Tab、Alt-Tab** —— 每切换一次，专注力就流失一次。
-- 每个项目开一个新窗口（或应用），还要 `cd` 找对目录。
+需要你回答的任务会标上“等你确认”。可以先看旁边打开的文档，再允许修改。
 
-Tybre.md 把这一切收进 **一个能记住所有状态的窗口**。
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/approval-zh.png" alt="AI 任务请求修改发布计划，旁边打开着这份文档" width="880" />
 
-| 😖 以前 | 🎯 用 Tybre |
-|---------|-------------|
-| 每个项目开一个新窗口/应用，再 alt-tab 到处找 | 一个窗口里用 `Ctrl+1–9` 即时切换项目 |
-| 为每个项目单独开一个终端窗口来管理 | 内置终端为**每个项目**保留会话 —— 只需一个窗口 |
-| 每次都要 `cd` 去找项目目录 | 一切换，该项目的位置、标签页、终端**原样恢复** |
+## 看看笔记怎么相连
 
----
+每份文档是一个点，每个链接是一条线。在列表里勾选其他项目，就能一起查看。
 
-## ✨ 功能
+<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/graph-zh.png" alt="一个项目里相互链接的笔记组成的图谱" width="880" />
 
-| | |
-|---|---|
-| 📝 **所见即所得 Markdown** | 基于 Milkdown 的语法浮现编辑器。阅读时是干净排版，悬停即显标记。内置 Shiki 代码高亮。 |
-| 🖥️ **内置终端** | 基于 xterm.js 的完整 PTY 终端。运行 Claude Code、git、npm，无需离开窗口。每个项目支持多会话。 |
-| 🌐 **内嵌浏览器** | 内置带地址栏的浏览器面板，即时预览成果。不必再 Alt-Tab 到 Chrome。 |
-| ⚡ **项目即时切换** | `Ctrl+1–9` 在项目间跳转。每个项目都保留自己的标签页、终端会话与工作区状态。 |
-| 💾 **会话恢复** | 关闭再打开 —— 所有项目、标签页、终端状态都停留在你离开的位置。 |
-| 🪶 **原生 · 5MB** | Tauri 原生构建。没有 Electron 的臃肿，响应即时。支持 macOS（Apple Silicon 与 Intel）和 Windows。 |
-
----
-
-## 📸 截图
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/assets/screenshot.png" alt="Tybre.md 编辑器 —— 语法浮现式所见即所得" width="760" />
-<br />
-<sub>语法浮现式 WYSIWYG —— 悬停一行即显 <code>##</code> 标记，并实时统计字数与字符数。</sub>
-</div>
-
----
-
-## ⚖️ Tybre 与其他工具对比
-
-|  | **Tybre.md** | Typora | Obsidian | VS Code | Notion |
-|--|:--:|:--:|:--:|:--:|:--:|
-| 所见即所得 Markdown | ✅ | ✅ | 🟡 | ❌ | ✅ |
-| 内置终端 | ✅ | ❌ | 🟡 | ✅ | ❌ |
-| 内嵌浏览器预览 | ✅ | ❌ | 🟡 | 🟡 | ❌ |
-| Claude Code 原生支持 | ✅ | ❌ | ❌ | ❌ | ❌ |
-| 项目即时切换 | ✅ | ❌ | 🟡 | 🟡 | ❌ |
-| 原生应用（< 10MB） | ✅ | ✅ | ❌ | ❌ | ❌ |
-| 一次买断 | ✅ | ✅ | 🟡 | ✅ | ❌ |
-
-<sub>✅ 支持 · 🟡 部分支持 · ❌ 不支持</sub>
-
----
-
-## 📦 安装
+## 安装
 
 ### macOS
 
-打开**终端**并粘贴：
+打开“终端”，粘贴：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/install.sh | bash
+curl -fsSL https://tybre.md/install.sh | bash
 ```
 
-支持 **Apple Silicon (M1/M2/M3)** 与 **Intel**。安装后在 Spotlight（⌘ Space）搜索 "Tybre"。
+支持 Apple Silicon 和 Intel。
 
 ### Windows
 
-**PowerShell：**
+在 PowerShell 中：
 
 ```powershell
-irm https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/install.ps1 | iex
+irm https://tybre.md/install.ps1 | iex
 ```
 
-**命令提示符（CMD）：**
+在命令提示符中：
 
 ```batch
-curl -fsSL https://raw.githubusercontent.com/Hyunki6040/tybre-md-releases/main/install.cmd -o install.cmd && install.cmd && del install.cmd
+curl -fsSL https://tybre.md/install.cmd -o install.cmd && install.cmd && del install.cmd
 ```
 
-将 x64 版本安装到 `%LOCALAPPDATA%\Programs`（无需管理员权限）。安装后在开始菜单搜索 "Tybre"。
+为当前账户安装 64 位版本，不需要管理员权限。
 
-> 想用安装包？从[**最新版本**](https://github.com/Hyunki6040/tybre-md-releases/releases/latest)下载安装程序。
+### 或者下载文件
 
----
+所有版本都在 [Releases](https://github.com/Hyunki6040/tybre-md-releases/releases) 页面。
 
-## 🔄 自动更新
+| 电脑 | 文件 |
+| --- | --- |
+| macOS，Apple Silicon | `Tybre.md_*_aarch64.dmg` |
+| macOS，Intel | `Tybre.md_*_x64.dmg` |
+| Windows，64 位 | `Tybre.md_*_x64-setup.exe` |
 
-更新在 **应用内自动** 推送。有新版本时会出现提示横幅 —— 点击 **"Update now"**，Tybre 会自行更新并重启。无需重新下载或安装。
+## 在手机上使用
 
----
+用手机回复审批请求，打开电脑上的文件和终端。手机应用要连接电脑上的 Tybre 使用。
 
-## ⬇️ 下载
+- **Android**：[下载 APK](https://github.com/Hyunki6040/tybre-md-releases/releases/download/mobile/Tybre.apk)。没有上架 Google Play。
+- **iPhone**：由 Mac 或 Linux 电脑上的 Tybre 通过数据线安装。
 
-所有版本与更新日志见 [**Releases**](https://github.com/Hyunki6040/tybre-md-releases/releases) 页面。
+[安装和连接步骤](https://tybre.md/zh/mobile)
 
-| 平台 | 文件 |
-|------|------|
-| macOS (Apple Silicon) | `Tybre.md_*_aarch64.dmg` |
-| macOS (Intel) | `Tybre.md_*_x64.dmg` |
-| Windows (x64) | `Tybre.md_*_x64-setup.exe` |
+## 更新
 
----
+Tybre 会在打开时检查并安装新版本。使用过程中有新版本时，点通知里的“立即更新”。想先试新功能，可以在设置里把更新通道改成测试版。
 
-## ℹ️ 关于
+## 你的文件和 AI
 
-Tybre.md 使用 **Tauri v2 + React 19** 构建。源代码在私有仓库中维护；本仓库用于分发公开发行版二进制文件及自动更新端点。
+文档保存在你自己的电脑里。同步、共享和手机连接，只有在你亲手开启后才会开始。交给 AI 的内容，会发送给你选择的 AI 公司。Claude、Codex 等 AI 工具是各家公司开发的独立程序。
 
-🇰🇷 由 **Intense Lab** 在韩国打造。Tybre.md 为 **专有软件 —— 仅限个人非商业使用**（非开源）。未经事先书面许可，禁止商业使用。详见 [LICENSE](./LICENSE)。
+## 许可
+
+个人非商业使用免费。Tybre.md 不是开源软件，这个仓库存放发布文件和安装脚本。公司使用请看[公司版介绍](https://tybre.md/zh/enterprise)。完整条款见 [LICENSE](./LICENSE)。
+
+由韩国 Intense Lab 制作。 [tybre.md](https://tybre.md/zh)
